@@ -24,6 +24,10 @@ Allowed values for `<type>`:
 
 `<subject>` must be capitalized and written using the imperative, present tense.
 
+`[optional footer(s)]` may include:
+* Closed issues: `Closes #234`, `Closes #123, #245, #992`
+* Commit co-authors: `Co-authored-by: username <name@example.COM>`
+
 ***
 Se harán commits atómicos, que permitan un historial de commits claro y legible. Cada commit deberá contener un cambio autocontenido.
 (Un commit puede cambiar múltiples archivos, pero debería limitarse a una funcionalidad del sistema).
@@ -48,5 +52,9 @@ Valores permitidos para `<type>`:
 * `chore` (cambios de configuración, etc.)  
 
 `<subject>` deberá estar escrito en imperativo y comenzar con mayúscula.
+
+`[optional footer(s)]` podrá incluir:
+* Issues cerradas: `Closes #234`, `Closes #123, #245, #992`
+* Co-autores del commit: `Co-authored-by: username <name@example.COM>`
 
 
