@@ -5,7 +5,7 @@ Atomic commits will be produced, allowing a clear, readable commit history. Each
 Commits must follow the following template:
 
 ```
-<type>[optional scope]: <description> (70 char limit)
+<type>: <description> (70 char limit)
 
 [optional body] (line wrap at 80 char)
 
@@ -34,7 +34,7 @@ Se harán commits atómicos, que permitan un historial de commits claro y legibl
 
 Los commits seguirán el siguiente formato:
 ```
-<type>[optional scope]: <description> (70 char limit)
+<type>: <description> (70 char limit)
 
 [optional body] (line wrap at 80 char)
 
