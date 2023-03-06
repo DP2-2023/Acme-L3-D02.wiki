@@ -10,3 +10,16 @@ Se empleará el flujo de trabajo de **GitHub flow**.
 
 ### Nomenclatura de ramas
 Los nombres de las ramas se adherirán al siguiente formato: `<issue id>-<descriptive-name>`
+
+#### Ejemplos 
+**Issue**: D02-G-13-Administrator dashboards  
+**Issue Id**: #7  
+**Rama**: 7-g-administrator-dashboards  
+
+**Issue**: D02-G-Feature grouping 1  
+**Issue Id**: #27  
+**Rama**: 27-g-feature-grouping-1  
+
+**Issue**: D02-S1-Feature grouping  
+**Issue Id**: #26  
+**Rama**: 26-s1-feature-grouping  
