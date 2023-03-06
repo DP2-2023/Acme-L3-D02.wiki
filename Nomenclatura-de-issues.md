@@ -8,7 +8,7 @@ Donde:
 * Y es el número de requisito
 
 Se podrán agrupar issues para el desarrollo usando una issue de agrupación:
-> `DXX-G-Feature grouping`
+> `DXX-G-Feature grouping N`
 
 ## Requisitos individuales
 
